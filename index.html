@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Hotel - Luxury Hotel</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <div class="logo">
+          <h1>Alex Hotel</h1>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#rooms">Rooms</a></li>
+          <li><a href="#restaurant">Restaurant</a></li>
+          <li><a href="#activities">Activities</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#attractions">Attractions</a></li>
+
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="dark-mode-toggle" id="darkModeToggle">
+            <i class="fas fa-moon"></i>
+          </button>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-slideshow">
+        <div
+          class="hero-slide active"
+          style="
+            background-image: url('/pexels-boonkong-boonpeng-442952-1134176.jpg');
+          "
+        ></div>
+        <div
+          class="hero-slide"
+          style="background-image: url('/pexels-pixabay-164595\ \(1\).jpg')"
+        ></div>
+        <div
+          class="hero-slide"
+          style="background-image: url('/pexels-pixabay-261102\ \(1\).jpg')"
+        ></div>
+        <div
+          class="hero-slide"
+          style="background-image: url('/pexels-pixabay-271624\ \(1\).jpg')"
+        ></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="hero-title">Welcome to Alex Hotel</h1>
+        <p class="hero-subtitle">
+          Experience luxury & comfort like never before
+        </p>
+        <div class="hero-buttons">
+          <a href="#rooms" class="btn btn-primary">Book Now</a>
+          <a href="#services" class="btn btn-secondary">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="rooms" class="rooms">
+      <div class="container">
+        <h2 class="section-title">Choose Your Preferred Room</h2>
+        <div class="rooms-grid">
+          <div class="room-card">
+            <img src="/pexels-pixabay-164595 (1).jpg" alt="Single Room" />
+            <div class="room-info">
+              <h3>Single Room</h3>
+              <p class="price">$120 / night</p>
+              <ul class="room-features">
+                <li><i class="fas fa-wifi"></i> Free Wi-Fi</li>
+                <li><i class="fas fa-utensils"></i> Free Breakfast</li>
+                <li><i class="fas fa-snowflake"></i> Air Conditioning</li>
+              </ul>
+              <button class="btn btn-primary book-btn" data-room="Single Room">
+                Book Now
+              </button>
+            </div>
+          </div>
+          <div class="room-card">
+            <img src="/pexels-pixabay-271624 (1).jpg" alt="Double Room" />
+            <div class="room-info">
+              <h3>Double Room</h3>
+              <p class="price">$180 / night</p>
+              <ul class="room-features">
+                <li><i class="fas fa-wifi"></i> Free Wi-Fi</li>
+                <li><i class="fas fa-utensils"></i> Free Breakfast</li>
+                <li><i class="fas fa-snowflake"></i> Air Conditioning</li>
+                <li><i class="fas fa-tv"></i> TV</li>
+              </ul>
+              <button class="btn btn-primary book-btn" data-room="Double Room">
+                Book Now
+              </button>
+            </div>
+          </div>
+          <div class="room-card">
+            <img src="/pexels-pixabay-271618.jpg" alt="Luxury Suite" />
+            <div class="room-info">
+              <h3>Luxury Suite</h3>
+              <p class="price">$300 / night</p>
+              <ul class="room-features">
+                <li><i class="fas fa-wifi"></i> Free Wi-Fi</li>
+                <li><i class="fas fa-utensils"></i> Free Breakfast</li>
+                <li><i class="fas fa-snowflake"></i> Air Conditioning</li>
+                <li><i class="fas fa-tv"></i> TV</li>
+                <li><i class="fas fa-swimming-pool"></i> Pool View</li>
+              </ul>
+              <button class="btn btn-primary book-btn" data-room="Luxury Suite">
+                Book Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="restaurant" class="restaurant">
+      <div class="container">
+        <h2 class="section-title">
+          Alex Restaurant — Authentic Taste of Luxury
+        </h2>
+        <div class="restaurant-carousel">
+          <div class="carousel-container">
+            <div class="chef-card" data-chef="chef1">
+              <img
+                src="/pexels-miquel-ferran-gomez-figueroa-2172703-3814446.jpg"
+                alt="Chef Ahmed"
+              />
+              <div class="chef-info">
+                <h3>Chef Ahmed</h3>
+                <p class="specialty">Middle Eastern Cuisine</p>
+                <button class="btn btn-primary view-menu-btn">View Menu</button>
+              </div>
+            </div>
+            <div class="chef-card" data-chef="chef2">
+              <img src="/pexels-reneterp-3217156.jpg" alt="Chef Fatima" />
+              <div class="chef-info">
+                <h3>Chef Ali</h3>
+                <p class="specialty">Italian Cuisine</p>
+                <button class="btn btn-primary view-menu-btn">View Menu</button>
+              </div>
+            </div>
+            <div class="chef-card" data-chef="chef3">
+              <img src="/pexels-rdne-5779365.jpg" alt="Chef Omar" />
+              <div class="chef-info">
+                <h3>Chef Omar</h3>
+                <p class="specialty">Japanese Cuisine</p>
+                <button class="btn btn-primary view-menu-btn">View Menu</button>
+              </div>
+            </div>
+            <div class="chef-card" data-chef="chef4">
+              <img src="/pexels-reneterp-2544829.jpg" alt="Chef Layla" />
+              <div class="chef-info">
+                <h3>Chef Mohamed</h3>
+                <p class="specialty">French Cuisine</p>
+                <button class="btn btn-primary view-menu-btn">View Menu</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="chef-menu" class="chef-menu" style="display: none">
+          <h3 id="menu-title"></h3>
+          <div id="menu-items" class="menu-items"></div>
+          <button class="btn btn-secondary" id="back-to-chefs">
+            Back to Chefs
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+          <div class="service-item">
+            <i class="fas fa-swimming-pool"></i>
+            <h3>Swimming Pool</h3>
+          </div>
+          <div class="service-item">
+            <i class="fas fa-spa"></i>
+            <h3>Spa</h3>
+          </div>
+          <div class="service-item">
+            <i class="fas fa-car"></i>
+            <h3>Transportation</h3>
+          </div>
+          <div class="service-item">
+            <i class="fas fa-tshirt"></i>
+            <h3>Laundry</h3>
+          </div>
+          <div class="service-item">
+            <i class="fas fa-wifi"></i>
+            <h3>Free Wi-Fi</h3>
+          </div>
+          <div class="service-item">
+            <i class="fas fa-glass-cheers"></i>
+            <h3>Bar</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="activities" class="activities">
+      <div class="container">
+        <h2 class="section-title">Our Activities</h2>
+        <div class="activities-grid">
+          <div class="activity-card">
+            <img src="/pexels-panoutsi-1679509-3208081.jpg" alt="Boat Tour" />
+            <div class="activity-info">
+              <h3>Boat Tour</h3>
+              <p class="price">$50 / person</p>
+              <p class="time">2 hours</p>
+              <button
+                class="btn btn-primary book-activity-btn"
+                data-activity="Boat Tour"
+              >
+                Book Now
+              </button>
+            </div>
+          </div>
+          <div class="activity-card">
+            <img src="/pexels-simon73-32176251.jpg" alt="Hiking Trip" />
+            <div class="activity-info">
+              <h3>Hiking Trip</h3>
+              <p class="price">$30 / person</p>
+              <p class="time">4 hours</p>
+              <button
+                class="btn btn-primary book-activity-btn"
+                data-activity="Hiking Trip"
+              >
+                Book Now
+              </button>
+            </div>
+          </div>
+          <div class="activity-card">
+            <img src="/pexels-lucaspezeta-2035066.jpg" alt="Yoga Session" />
+            <div class="activity-info">
+              <h3>Yoga Session</h3>
+              <p class="price">$20 / person</p>
+              <p class="time">1 hour</p>
+              <button
+                class="btn btn-primary book-activity-btn"
+                data-activity="Yoga Session"
+              >
+                Book Now
+              </button>
+            </div>
+          </div>
+          <div class="activity-card">
+            <img src="/pexels-jonathanborba-34357853.jpg" alt="Party Event" />
+            <div class="activity-info">
+              <h3>Party Event</h3>
+              <p class="price">$100 / person</p>
+              <p class="time">3 hours</p>
+              <button
+                class="btn btn-primary book-activity-btn"
+                data-activity="Party Event"
+              >
+                Book Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="offers" class="offers">
+      <div class="container">
+        <h2 class="section-title">Special Offers</h2>
+        <div class="offers-grid">
+          <div class="offer-card">
+            <h3>
+              20% Off on 3 Nights <br />
+              Stay
+            </h3>
+            <p>Enjoy a luxurious stay with our special discount.</p>
+            <button
+              class="btn btn-gold book-offer-btn"
+              data-offer="20% Off on 3 Nights Stay"
+            >
+              Book Now
+            </button>
+          </div>
+          <div class="offer-card">
+            <h3>Free Breakfast for First Night</h3>
+            <p>Start your day with complimentary breakfast.</p>
+            <button
+              class="btn btn-gold book-offer-btn"
+              data-offer="Free Breakfast for First Night"
+            >
+              Book Now
+            </button>
+          </div>
+          <div class="offer-card">
+            <h3>Summer Special Package</h3>
+            <p>Includes pool access and spa treatment.</p>
+            <button
+              class="btn btn-gold book-offer-btn"
+              data-offer="Summer Special Package"
+            >
+              Book Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="attractions" class="attractions">
+      <div class="container">
+        <h2 class="section-title">Nearby Attractions</h2>
+        <div class="attractions-grid">
+          <div class="attraction-card">
+            <img src="/pexels-hfahad337-3037435.jpg" alt="Mountain View" />
+            <div class="attraction-info">
+              <h3>Mountain View</h3>
+              <p class="distance">10 minutes by car</p>
+              <button
+                class="btn btn-gold learn-more-btn"
+                data-attraction="Mountain View"
+              >
+                Learn More
+              </button>
+            </div>
+          </div>
+          <div class="attraction-card">
+            <img
+              src="/pexels-thorsten-technoman-109353-338504.jpg"
+              alt="Beach Resort"
+            />
+            <div class="attraction-info">
+              <h3>Beach Resort</h3>
+              <p class="distance">5 minutes by car</p>
+              <button
+                class="btn btn-gold learn-more-btn"
+                data-attraction="Beach Resort"
+              >
+                Learn More
+              </button>
+            </div>
+          </div>
+          <div class="attraction-card">
+            <img src="/pexels-galerieb-1209978.jpg" alt="City Center" />
+            <div class="attraction-info">
+              <h3>City Center</h3>
+              <p class="distance">15 minutes by car</p>
+              <button
+                class="btn btn-gold learn-more-btn"
+                data-attraction="City Center"
+              >
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="container">
+        <h2 class="section-title">What Our Guests Say?</h2>
+        <div class="testimonials-carousel">
+          <div class="testimonial-card">
+            <h3>Ahmed Mohamed</h3>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>
+              "Amazing experience at Alex Hotel. Excellent service and luxurious
+              rooms."
+            </p>
+          </div>
+          <div class="testimonial-card">
+            <h3>Fatima Ali</h3>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>
+              "The restaurant is amazing and the food is delicious. Will
+              definitely return."
+            </p>
+          </div>
+          <div class="testimonial-card">
+            <h3>Omar Hassan</h3>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>
+              "The additional services like spa were amazing. Excellent hotel."
+            </p>
+          </div>
+          <div class="testimonial-card">
+            <h3>Layla Ahmed</h3>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>
+              "Alex Hotel exceeded all my expectations. The staff was incredibly
+              welcoming and the amenities were top-notch."
+            </p>
+          </div>
+          <div class="testimonial-card">
+            <h3>Mohamed Salem</h3>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>
+              "A perfect getaway. The rooms were clean, comfortable, and the
+              views were breathtaking. Highly recommend!"
+            </p>
+          </div>
+          <div class="testimonial-card">
+            <h3>Sara Khalid</h3>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>
+              "Fantastic hotel with great food and excellent service. The spa
+              treatments were relaxing and rejuvenating."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-content">
+          <div class="contact-form">
+            <form id="contactForm">
+              <input type="text" name="name" placeholder="Name" required />
+              <input type="email" name="email" placeholder="Email" required />
+              <textarea
+                name="message"
+                placeholder="Message"
+                required
+              ></textarea>
+              <button type="submit" class="btn btn-accent">Send</button>
+            </form>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <h2>Alex Hotel</h2>
+          </div>
+          <div class="footer-links">
+            <a href="#rooms">Rooms</a>
+            <a href="#restaurant">Restaurant</a>
+            <a href="#activities">Activities</a>
+            <a href="#offers">Offers</a>
+            <a href="#attractions">Attractions</a>
+
+            <a href="#contact">Contact</a>
+          </div>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <p class="copyright">&copy; 2023 Alex Hotel. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <div id="bookingModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Book a Room</h2>
+        <form id="bookingForm">
+          <input type="text" name="name" placeholder="Name" required />
+          <input type="tel" name="phone" placeholder="Phone Number" required />
+          <input type="date" name="checkin" required />
+          <input type="date" name="checkout" required />
+          <input
+            type="number"
+            name="guests"
+            placeholder="Number of Guests"
+            min="1"
+            required
+          />
+          <button type="submit" class="btn btn-primary">Confirm Booking</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Chatbot -->
+    <div id="chatbot" class="chatbot">
+      <div class="chatbot-header">
+        <h3>Alex Hotel Assistant</h3>
+        <button id="chatbot-close" class="chatbot-close">&times;</button>
+      </div>
+      <div id="chatbot-messages" class="chatbot-messages"></div>
+      <div class="chatbot-input">
+        <input
+          type="text"
+          id="chatbot-input-field"
+          placeholder="Ask me anything about the hotel..."
+        />
+        <button id="chatbot-send" class="chatbot-send">Send</button>
+      </div>
+    </div>
+    <button id="chatbot-toggle" class="chatbot-toggle">
+      <i class="fas fa-comments"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
